@@ -1,0 +1,31 @@
+/* Replaced Tailwind with simple global CSS for MUI + plain styles */
+html, body, #root { height: 100%; margin: 0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; background: #f7fafc; color: #111827; }
+
+.app-container { min-height: 100vh; }
+
+.card { background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.06); border-radius: 8px; padding: 16px; }
+.badge { display:inline-flex; align-items:center; padding:4px 8px; border-radius:999px; font-size:12px; }
+.badge--pending { background:#FEF3C7; color:#92400E }
+.badge--shipped { background:#DBEAFE; color:#1E3A8A }
+.badge--delivered { background:#DCFCE7; color:#065F46 }
+.badge--paid { background:#DCFCE7; color:#065F46 }
+.badge--failed { background:#FEE2E2; color:#991B1B }
+.btn { padding:6px 10px; border-radius:6px; background:#fff; border:1px solid #e5e7eb; cursor:pointer }
+.btn--primary { background:#ef4444; color:#fff; border:none }
+.nav { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; background:#fff; border-bottom:1px solid #e5e7eb; position:sticky; top:0; z-index:30 }
+.nav .brand { display:flex; gap:12px; align-items:center }
+.nav .links { display:flex; gap:8px }
+.nav .links a { padding:6px 8px; border-radius:6px; text-decoration:none; color:#374151 }
+.nav .links a.active { background:#fff0f0; color:#b91c1c }
+
+.grid { display:grid; gap:16px }
+.grid.cols-4 { grid-template-columns:repeat(4, 1fr) }
+.grid.cols-2 { grid-template-columns:repeat(2, 1fr) }
+
+.hidden-md { display:none }
+
+@media(min-width:768px){ .hidden-md{ display:block } }
+
+.spinner { border-radius:50%; border:4px solid #f3f4f6; border-top-color:#ef4444; width:32px; height:32px; animation:spin 1s linear infinite }
+@keyframes spin { to { transform:rotate(360deg) } }
+
